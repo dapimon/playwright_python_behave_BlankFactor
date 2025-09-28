@@ -205,3 +205,5 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+my_reports.json
+test-results/models-test-sample-py-test-has-title-chromium/trace.zip
